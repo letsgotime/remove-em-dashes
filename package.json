@@ -1,0 +1,14 @@
+{
+  "name": "remove-em-dashes",
+  "version": "1.0.0",
+  "description": "Find and remove em dashes and en dashes in your writing, from the command line or CI. Zero dependencies.",
+  "bin": { "em-dash": "bin/em-dash.js" },
+  "main": "src/lib.js",
+  "files": ["bin", "src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["em-dash", "remove-em-dashes", "ai-writing", "linter", "cli", "markdown", "copywriting"],
+  "author": "Paddock20 <hello@paddock20.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/letsgotime/remove-em-dashes"
+}
