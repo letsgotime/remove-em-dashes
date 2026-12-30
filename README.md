@@ -77,4 +77,4 @@ npm test
 
 ## License
 
-MIT. Built by [Paddock20](https://paddock20.com), a custom software development company for owner-led businesses.
+MIT. Made by [Paddock20](https://paddock20.com), a website design and development company in Nashville, TN. See [website development services](https://paddock20.com/website-development).
